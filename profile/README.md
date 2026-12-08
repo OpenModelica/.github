@@ -93,11 +93,14 @@ Tools for the Common Requirement Modeling Language.
 
 ### Julia
 
-An experimental Modelica compiler written in Julia, and its packages. Register [OpenModelicaRegistry](https://github.com/OpenModelica/OpenModelicaRegistry) to install them.
+A Modelica environment written in Julia, and its packages. 
+These are registered in the Julia general registry but are also available in [OpenModelicaRegistry](https://github.com/OpenModelica/OpenModelicaRegistry).
 
 | Repository | Description |
 | --- | --- |
-| [OM.jl](https://github.com/OpenModelica/OM.jl) | Modelica compiler in Julia |
+| [OMJL](https://github.com/OpenModelica/OM.jl) | Modelica compiler in Julia [![MSL 4.1.0 coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fopenmodelica.github.io%2FOMLibraryTesting.jl%2Fmsl-4.1.0%2Fbadge.json)](https://openmodelica.github.io/OMLibraryTesting.jl/msl-4.1.0/) |
 | [OMFrontend.jl](https://github.com/OpenModelica/OMFrontend.jl), [OMBackend.jl](https://github.com/OpenModelica/OMBackend.jl) | Frontend and backend |
 | [OpenModelicaParser.jl](https://github.com/OpenModelica/OpenModelicaParser.jl), [MetaModelica.jl](https://github.com/OpenModelica/MetaModelica.jl) | Parser and MetaModelica language support |
 | [BaseModelicaLibraryTesting.jl](https://github.com/OpenModelica/BaseModelicaLibraryTesting.jl), [OMLibraryTesting.jl](https://github.com/OpenModelica/OMLibraryTesting.jl) | Library testing |
+
+[OMJL Library coverage is tracked here](https://openmodelica.github.io/OMLibraryTesting.jl/)
